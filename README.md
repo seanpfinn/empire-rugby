@@ -62,6 +62,6 @@ The 2026 season is told as **stadium scoreboards** (Old Blue's D1 and Syracuse's
 
 ## Social preview & metadata
 
-Live: {{URL}}
+Live: https://empire-rugby.vercel.app
 
 `og:url` and the canonical point at the deploy URL until launch, so Facebook and LinkedIn show this preview instead of re-scraping the old site. **At launch, find-and-replace the deploy URL with the real domain** in `index.html`, then run it through the Facebook Sharing Debugger.
